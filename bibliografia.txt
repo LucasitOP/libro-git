@@ -1,0 +1,2 @@
+Scott Chacon and Ben Straub. ProGit. Apress.
+ Ryan Hodson. Ry Git Tutorial
